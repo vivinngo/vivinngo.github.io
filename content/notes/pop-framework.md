@@ -1,9 +1,14 @@
 ---
-title: "POP - Method for a concise verbal report"
+title: POP - Method for a concise verbal report
 date: 2026-06-23
-description: "A framework to report your task more concise"
-tags: ["career", "startups", "personal_growth", "productivity"]
-categories: [career]
+description: A framework to report your task more concise
+tags:
+  - career
+  - startups
+  - personal_growth
+  - productivity
+categories:
+  - career
 draft: false
 ---
 I find that using this framework when reporting my progress during standup meetings is very concise and helpful. Before this, I usually struggled and thought a lot about what I should say, how long or how short should I report. My manager taught me this framework and definitely it helps my report more concise, and helps team members to grab the context quickly.

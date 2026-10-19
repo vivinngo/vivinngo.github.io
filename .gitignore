@@ -1,3 +1,11 @@
 public/
 .hugo_build.lock
 .DS_Store
+
+# Obsidian — ignore volatile workspace state, keep shared config
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Front Matter — regenerable cache
+.frontmatter/database/

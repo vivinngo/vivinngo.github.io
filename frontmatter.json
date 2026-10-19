@@ -1,0 +1,70 @@
+{
+  "$schema": "https://frontmatter.codes/frontmatter.schema.json",
+  "frontMatter.framework.id": "hugo",
+  "frontMatter.framework.startCommand": "hugo server -D",
+  "frontMatter.preview.host": "http://localhost:1313",
+  "frontMatter.site.baseURL": "https://vivinngo.github.io",
+  "frontMatter.dashboard.openOnStart": true,
+  "frontMatter.dashboard.content.pagination": true,
+  "frontMatter.content.publicFolder": "static",
+  "frontMatter.content.defaultFileType": "md",
+  "frontMatter.content.autoUpdateDate": false,
+  "frontMatter.content.pageFolders": [
+    {
+      "title": "Blogs",
+      "path": "[[workspace]]/content/blogs"
+    },
+    {
+      "title": "Notes",
+      "path": "[[workspace]]/content/notes"
+    },
+    {
+      "title": "Learning Materials",
+      "path": "[[workspace]]/content/learning-materials"
+    }
+  ],
+  "frontMatter.taxonomy.dateFormat": "yyyy-MM-dd'T'HH:mm:ssXXX",
+  "frontMatter.taxonomy.contentTypes": [
+    {
+      "name": "default",
+      "pageBundle": false,
+      "previewPath": "blogs",
+      "fields": [
+        {
+          "title": "Title",
+          "name": "title",
+          "type": "string",
+          "single": true
+        },
+        {
+          "title": "Publishing date",
+          "name": "date",
+          "type": "datetime",
+          "default": "{{now}}",
+          "isPublishDate": true
+        },
+        {
+          "title": "Description (shown in cards & SEO)",
+          "name": "description",
+          "type": "string"
+        },
+        {
+          "title": "Tags",
+          "name": "tags",
+          "type": "tags"
+        },
+        {
+          "title": "Categories",
+          "name": "categories",
+          "type": "categories"
+        },
+        {
+          "title": "Draft",
+          "name": "draft",
+          "type": "draft",
+          "default": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "livePreview": true,
+  "showLineNumber": false,
+  "readableLineLength": true,
+  "useMarkdownLinks": true,
+  "newLinkFormat": "absolute",
+  "attachmentFolderPath": "static/img",
+  "alwaysUpdateLinks": true,
+  "userIgnoreFilters": [
+    "themes/",
+    "public/",
+    "resources/",
+    "layouts/",
+    "assets/",
+    "i18n/",
+    "data/",
+    "archetypes/",
+    ".github/",
+    ".frontmatter/",
+    "static/",
+    "hugo.toml",
+    "PLAN.md"
+  ]
+}
