@@ -11,6 +11,7 @@ categories:
 draft: false
 content:
 ---
+![Cover image](/img/labeling_yourself.jpg)
 When we ask people “What do you do?”. The common answers are: “I’m a doctor, an engineer, a salesperson, a marketer, etc”. After that answer, we seem to have a bias about that person, based on our observation and experience so far.
 
 For example, IT-ers are rough and not good at business, or business people are not good at technical . Artists are not good at calculating and business. There are a ton of stereotypes that we apply to other people, and sadly, we also apply them to ourselves. Because what you think about others also reflects your thoughts about yourself.
