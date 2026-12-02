@@ -1,5 +1,12 @@
-![](static/img/Protect%20Your%20Data%20Keyboard%20Key.png)
-
+---
+title: Wait,... Is your customer data at risk?
+date: 2026-12-02T23:00:00+01:00
+description: Leveraging AI with analytics work without exposing customer data
+tags:
+categories:
+  - AI topic
+---
+![](static/img/Pasted%20image%2020261202234045.png)
 With the speed of returning results from analysis tasks, we easily over-rely on AI tools, such as Claude. We tend to send data files and ask for quick analysis or insights. Or we use Claude extension which monitors our screen and helps us make dashboards or adjust Excel files, for example.
 
 They are very helpful, but is there a risk of data exposure? Can Claude see our customer data? This is a question that your boss asks, and you have to be ready to answer. Not only the files you upload to Claude (obviously it sees them), but also the data visible on the screen that you ask Claude to work on in the browser, even when not doing data analysis, when you just use Claude for formatting files or creating charts.
