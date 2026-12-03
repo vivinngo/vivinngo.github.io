@@ -1,6 +1,6 @@
 ---
 title: The art of unlabeling yourself
-date: 2026-12-2T20:13:50Z
+date: 2026-12-02T20:13:50Z
 description: By unlabeling yourself, you allow yourself to experience more and live life to the full
 tags:
   - personal_growth
